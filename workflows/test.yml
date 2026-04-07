@@ -1,0 +1,18 @@
+name: demo-release
+on:
+  push:
+    branches: 
+        - dev
+    tags:
+        - "v*"
+jobs:
+    demo-release:
+        steps:
+          - name: steps one
+            uses: actions/checkout@v3
+          - name: install python ste up
+            uses: actions/setup-python@v4
+            with:
+                python-version: "3.9"
+            steps: run a code
+            run: python app.py
